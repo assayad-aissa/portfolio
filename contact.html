@@ -75,8 +75,11 @@
                             Naam <span class="text-red-700" aria-hidden="true">*</span>
                         </label>
                         <input type="text" id="naam" name="naam" autocomplete="name" required
-                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"
-                            placeholder="Jouw volledige naam">
+                        aria-describedby="naam-hulp"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 peer user-invalid:border-red-700"
+                            >
+                            <p id="naam-hulp" class="mt-1 text-sm text-gray-600">Vul je volledige naam in.</p>
+                            <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Vul je naam in, zodat ik weet wie je bent.</p>
                     </div>
 
                     <div class="pb-2">
@@ -84,8 +87,12 @@
                             E-mailadres <span class="text-red-700" aria-hidden="true">*</span>
                         </label>
                         <input type="email" id="email" name="email" autocomplete="email" required
-                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"
-                            placeholder="jouw.email@example.com">
+                        aria-describedby="email-hulp"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 peer user-invalid:border-red-700"
+                            >
+                        <p id="email-hulp" class="mt-1 text-sm text-gray-600">Vul een e-mailadres in zoals jouw.email@example.com.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals jouw.email@example.com.</p>
+                            
                     </div>
 
                     <div class="pb-2">
@@ -93,11 +100,14 @@
                             Bericht <span class="text-red-700" aria-hidden="true">*</span>
                         </label>
                         <textarea id="bericht" name="bericht" rows="5" required
-                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"
+                        aria-describedby="bericht-hulp" minlength="15"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg text-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 peer user-invalid:border-red-700"
                             placeholder="Schrijf hier je bericht..."></textarea>
+                        <p id="bericht-hulp" class="mt-1 text-sm text-gray-600">Schrijf een bericht dat minimum 15 karakters bevat. </p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Je bericht is te kort, schrijf minimum 15 karakters.</p>    
                     </div>
 
-                    <div class="pb-2">
+                    <div class="py-2">
                         <button type="submit"
                             class="px-6 py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-semibold rounded-lg shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">
                             Verstuur bericht
