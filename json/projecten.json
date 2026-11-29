@@ -7,11 +7,11 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "DNS Lookup Tool",
+        "titel": "Tech Nieuws API",
         "samenvatting": "Een handige tool om te zien welke IP-adressen achter een site schuilen.",
-        "afbeelding": "assets/images/afbeelding-3.jpg",
-        "alt": "De inhoud van een JSON-bestand dat waarden bevat die in de API worden gebruikt.",
-        "link": "project-dns-lookup.html"
+        "afbeelding": "assets/images/json-voorbeeld.png",
+        "alt": "Een voorbeeld van wat je terugkrijgt in Postman wanneer je een GET request stuurt naar de endpoint.",
+        "link": "project-tech-nieuws.html"
     },
     {
         "titel": "Linux Schijfbeheer",

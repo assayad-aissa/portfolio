@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aïssa Assayad, student systeem- en netwerkbeheer - de projectpagina van DNS-Lookup Tool</title>
+    <title>Aïssa Assayad, student systeem- en netwerkbeheer - de projectpagina van Tech Nieuws API</title>
     <meta name="description"
-        content="Bekijk de details, gebruikte tools en mijn aanpak bij dit praktische project, genaamd DNS-Lookup Tool">
+        content="Bekijk de details, gebruikte tools en mijn aanpak bij dit praktische project, genaamd Tech Nieuws API.">
 
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
 
@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
 
+    <script defer src="js/nieuws.js"></script>
     <script defer src="js/menu.js"></script>
 </head>
 
@@ -53,9 +54,8 @@
                             class="hidden group-hover:block group-focus-within:block md:absolute left-0 pt-4 rounded-lg border border-gray-200 bg-white p-2 shadow-lg ">
                             <li><a href="project-webwiz.html"
                                     class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a> </li>
-                            <li><a href="project-dns-lookup.html" aria-current="page"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold hover:bg-gray-100">DNS Lookup
-                                    API</a></li>
+                            <li><a href="project-tech-nieuws.html" aria-current="page"
+                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold hover:bg-gray-100">Tech Nieuws API</a></li>
                             <li><a href="project-linux-schijfbeheer.html"
                                     class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Linux
                                     Schijfbeheer</a></li>
@@ -85,35 +85,47 @@
             <main id="inhoud"
                 class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
                 <div>
-                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">Dns-Lookup Tool
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">Tech Nieuws API
                     </h1>
                     <p class="text-sm text-gray-500">Gepubliceerd in 2026</p>
                 </div>
 
                 <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
-                    <img src="assets/images/webwiz-foto.jpg" alt="Netwerkschema van het Webwiz-project met allerlei toestellen die samen verbonden zijn." width="1200"
+                    <img src="assets/images/json-voorbeeld.png" alt="Een voorbeeld van wat je terugkrijgt in Postman wanneer je een GET request stuurt naar de endpoint." width="1200"
                         height="800" class="h-90 w-full object-cover">
                 </div>
 
                 <section class="pt-2">
                     <h2 class="text-xl font-bold text-gray-900 mb-2">Beschrijving</h2>
                     <p class="text-gray-600 leading-relaxed text-sm md:text-base">
-                        Als groepsopdracht per 2 kregen we de taak om een bedrijf te voorzien van netwerkinfrastructuur.
+                        Voor het vak <strong class="font-semibold text-gray-900">Webtechnologie</strong> bouwde ik een webtoepassing die actuele technologieberichten ophaalt via de publieke Hacker News API. Het doel was om live JSON-gegevens te verwerken en overzichtelijk weer te geven zonder betaalmuren.
                     </p>
                 </section>
 
                 <section class="pt-2 border-t border-gray-100">
                     <h2 class="text-xl font-bold text-gray-900 mb-2">Aanpak</h2>
                     <p class="text-gray-600 leading-relaxed text-sm md:text-base">
-                        Voorbeeld aanpak van het project,stap voor stap hoe.
+                        Ik testte eerst het <strong class="font-semibold text-gray-900">/search</strong>-endpoint in Postman en bouwde daarna een apart JavaScript-bestand met <code class="font-semibold text-gray-900">fetch()</code>. Met een eigen filterfunctie sluit ik bekende betaalmuur-domeinen uit en beperk ik het overzicht tot vijf vrije artikels.
                     </p>
                 </section>
+
+                <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+                    <img src="assets/images/uitleg-werking-javascript.png" alt="Een korte samenvatting van de JavaScript termen en waarvoor ze gebruikt worden in mijn project." width="1200"
+                        height="800" class="h-120 w-full object-cover">
+                </div>
 
                 <section class="pt-2 border-t border-gray-100">
                     <h2 class="text-xl font-bold text-gray-900 mb-2">Resultaat</h2>
                     <p class="text-gray-600 leading-relaxed text-sm md:text-base">
-                        verwachte resultaat? en tevredenheid
+                        De pagina toont bij het laden meteen vijf recente tech-artikels met klikbare titel, auteur en publicatiedatum. Dankzij <strong class="font-semibold text-gray-900">textContent</strong> en een HTML-sjabloon blijft de toepassing beschermd tegen XSS en vangt ze laad- en foutstatussen netjes op.
                     </p>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">Live demonstratie: Actueel Tech Nieuws</h2>
+                    <p id="melding" role="status" class="text-sm text-gray-600 mb-4">Nieuws laden...</p>
+                    <div id="lijst"></div>
+                    <p class="mt-4 text-xs text-gray-500">Bron: Hacker News (Algolia API)</p>
                 </section>
             </main>
 
@@ -123,7 +135,7 @@
 
                     <ul class=" text-sm">
                         <li class="text-gray-900 pb-2"><strong>Jaar:</strong> 2026</li>
-                        <li class="text-gray-900 pb-2"><strong>Rol:</strong> Netwerkbeheerder</li>
+                        <li class="text-gray-900 pb-2"><strong>Rol:</strong> Frontend & API-integratie</li>
                         <li class="text-gray-900 pb-2"><strong>Duur:</strong> 3 weken</li>
                         <li class="text-gray-900 pb-2"><strong>Type:</strong> Labo-opdracht</li>
                     </ul>
@@ -134,16 +146,19 @@
                     <ul class="flex flex-wrap gap-2">
                         <li
                             class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
-                            Packet Tracer</li>
+                            Postman</li>
                         <li
                             class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
-                            Linux</li>
+                            Algolia API</li>
                         <li
                             class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
-                            Python</li>
+                            Javascript</li>
                         <li
                             class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
-                            Raspberry Pi</li>
+                            HTML5</li>
+                        <li
+                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            Tailwind CSS</li>
                     </ul>
                 </section>
             </aside>
@@ -164,6 +179,18 @@
             </ul>
         </footer>
     </div>
+
+    <template id="sjabloon">
+        <article class="font-semibold text-gray-900">
+            <h3 class="font-semibold text-gray-900">
+                <a href="#" data-veld="link" target="_blank" rel="noopener"
+                    class="text-sky-700 hover:text-sky-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 rounded"></a>
+            </h3>
+            <p class="mt-1 text-xs text-gray-600"> Auteur:<span data-veld="auteur"></span> &bull; 
+                                                          <span data-veld="datum"></span> 
+            </p>
+        </article>
+    </template>
 </body>
 
 </html>
