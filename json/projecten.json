@@ -7,7 +7,7 @@
         "link": "project-webwiz.html"
     },
     {
-        "titel": "DNS Lookup API",
+        "titel": "DNS Lookup Tool",
         "samenvatting": "Een handige tool om te zien welke IP-adressen achter een site schuilen.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "De inhoud van een JSON-bestand dat waarden bevat die in de API worden gebruikt.",
@@ -15,27 +15,27 @@
     },
     {
         "titel": "Linux Schijfbeheer",
-        "samenvatting": "De inhoud van een zelfgemaakt bestand recupereren bij een medestudent d.m.v. een image",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "De Linux terminal waarop een paar commando's op staan.",
         "link": "project-linux-schijfbeheer.html"
     },
     {
         "titel": "Active Directory",
-        "samenvatting": "Een praktijkopdracht voor het vak Serverbeheer waarin ik gebruikers, groepen en toegangsrechten binnen een Windows-domein beheer.",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "De Active Directory omgeving.",
         "link": "project-active-directory.html"
     },
     {
-        "titel": "DIY IoT-project",
+        "titel": "DIY IoT",
         "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "Het afgewerkt apparaat.",
         "link": "project-diy-iot.html"
     },
     {
-        "titel": "Eigen homelab-server",
+        "titel": "Homelab-server",
         "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "De oude desktop-pc waar de homelab op draait.",
