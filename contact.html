@@ -16,9 +16,13 @@
 
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
     <script defer src="js/menu.js"></script>
-    
+    <script defer src="js/map.js"></script>
+
 </head>
 
 <body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
@@ -139,6 +143,14 @@
                             je bericht.</p>
                     </div>
                 </form>
+
+                <section class="mt-8 pt-8 border-t border-gray-200">
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">Locatie</h2>
+                    <p class="text-sm text-gray-600 mb-4">
+                        2900 Schoten, Antwerpen, België
+                    </p>
+                    <div id="map" class="h-72 md:h-80 w-full rounded-xl border border-gray-200 z-0"></div>
+                </section>
             </main>
 
             <aside class="bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col gap-6">
