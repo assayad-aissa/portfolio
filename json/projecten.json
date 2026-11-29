@@ -29,14 +29,14 @@
     },
     {
         "titel": "DIY IoT-project",
-        "samenvatting": "Een persoonlijk hobbyproject waarin ik een slimme apparaat en sensoren koppel en aanstuur binnen mijn eigen thuisnetwerk.",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "Het afgewerkt apparaat.",
         "link": "project-diy-iot.html"
     },
     {
         "titel": "Eigen homelab-server",
-        "samenvatting": "Een persoonlijk project waarin ik een bestaande desktop-pc ombouw tot een eigen homelab-server.",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-3.jpg",
         "alt": "De oude desktop-pc waar de homelab op draait.",
         "link": "project-homelab-server.html"
