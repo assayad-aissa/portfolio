@@ -8,7 +8,7 @@
     },
     {
         "titel": "Tech Nieuws API",
-        "samenvatting": "Een handige tool om te zien welke IP-adressen achter een site schuilen.",
+        "samenvatting": "Een webtoepassing die actuele tech-artikels ophaalt via de Hacker News API.",
         "afbeelding": "assets/images/json-voorbeeld.png",
         "alt": "Een voorbeeld van wat je terugkrijgt in Postman wanneer je een GET request stuurt naar de endpoint.",
         "link": "project-tech-nieuws.html"
