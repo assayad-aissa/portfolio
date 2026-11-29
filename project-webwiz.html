@@ -35,19 +35,36 @@
             <label for="menu-knop"
                 class="cursor-pointer rounded-lg border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100  md:hidden ">Menu</label>
 
-            <nav class="hidden w-full peer-checked:block md:block pt-3 border-t border-gray-200" aria-label="Hoofdmenu">
+            <nav class=" hidden w-full peer-checked:block md:block pt-3 border-t border-gray-200" aria-label="Hoofdmenu">
                 <ul class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
                     <li>
                         <a href="index.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
+                            class="block px-4 py-2 rounded-lg  text-sky-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
                     </li>
-                    <li>
-                        <a href="portfolio.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="project.html" aria-current="page"
-                            class="block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Project</a>
+                    <li class="relative">
+                       <div class="flex items-center justify-center" >
+                            <a href="portfolio.html" 
+                                class="block px-4 py-2 rounded-lg bg-sky-100 text-sky-900
+                                font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
+                            <label for="submenu-toggle" aria-label="Toon alle projecten"
+                                    class="cursor-pointer px-2 py-2 rounded-lg text-gray-700 hover:bg-gray-100"
+                                >
+                                ▾
+                                </label>
+                       </div>
+
+                       <input type="checkbox" id="submenu-toggle" class="peer hidden">
+
+                       <ul class="hidden peer-checked:block md:absolute left-0 mt-2 rounded-lg border border-gray-200 bg-white p-2 shadow-lg ">
+                        <li><a href="project-webwiz.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a> </li>
+                        <li><a href="project-dns-lookup.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">DNS Lookup API</a></li>
+                        <li><a href="project-linux-schijfbeheer.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Linux Schijfbeheer</a></li>
+                        <li><a href="project-active-directory.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Active Directory</a></li>
+                        <li><a href="project-diy-iot.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">DIY IoT-project</a></li>
+                        <li><a href="project-homelab-server.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Homelab-server</a></li>
+                       </ul>
+                    
+                        
                     </li>
                     <li>
                         <a href="contact.html"
@@ -62,7 +79,7 @@
             <main id="inhoud"
                 class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
                 <header>
-                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">Webwiz
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">WebWiz
                     </h1>
                     <p class="text-sm text-gray-500">Gepubliceerd in 2026</p>
                 </header>
