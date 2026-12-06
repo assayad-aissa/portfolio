@@ -9,7 +9,7 @@
     {
         "titel": "Tech Nieuws API",
         "samenvatting": "Een webtoepassing die actuele tech-artikels ophaalt via de Hacker News API.",
-        "afbeelding": "assets/images/json-voorbeeld.png",
+        "afbeelding": "assets/images/json-voorbeeld.webp",
         "alt": "Een voorbeeld van wat je terugkrijgt in Postman wanneer je een GET request stuurt naar de endpoint.",
         "link": "project-tech-nieuws.html"
     },
@@ -30,14 +30,14 @@
     {
         "titel": "DIY IoT",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/afbeelding-3.jpg",
+        "afbeelding": "assets/images/afbeelding-1.jpg",
         "alt": "Het afgewerkt apparaat.",
         "link": "project-diy-iot.html"
     },
     {
         "titel": "Homelab-server",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/afbeelding-3.jpg",
+        "afbeelding": "assets/images/afbeelding-2.jpg",
         "alt": "De oude desktop-pc waar de homelab op draait.",
         "link": "project-homelab-server.html"
     }
