@@ -12,7 +12,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
@@ -46,13 +47,13 @@
                         <a href="index.html"
                             class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
                     </li>
-                    <li class="relative group">
+                    <li class="relative group flex flex-col items-center">
 
                         <a href="portfolio.html" aria-current="page"
                             class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 bg-sky-100 text-sky-900 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
 
                         <ul
-                            class="hidden group-hover:block group-focus-within:block md:absolute left-0 pt-4 rounded-lg border border-gray-200 bg-white p-2 shadow-lg z-10">
+                            class="hidden group-hover:block group-focus-within:block md:absolute top-full rounded-lg border border-gray-200 bg-white p-2 shadow-lg z-10">
                             <li><a href="project-webwiz.html"
                                     class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
                             </li>
@@ -83,7 +84,7 @@
             </nav>
         </header>
 
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 items-start gap-8 mb-8">
 
             <main id="inhoud" class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm">
                 <h1 class="text-2xl font-bold mb-6 text-gray-900 tracking-tight">Mijn Projecten</h1>
@@ -97,7 +98,7 @@
             </main>
 
             <aside
-                class="bg-white border border-gray-200 p-4 lg:p-6 rounded-xl shadow-sm flex flex-col justify-between">
+                class="bg-white border border-gray-200 p-4 md:sticky md:top-6 lg:p-6 rounded-xl shadow-sm flex flex-col justify-between">
                 <div>
                     <h2 class="text-lg font-bold text-gray-900 mb-4 pb-2">Overzicht</h2>
                     <p class="mb-5 border-b border-gray-300">Aantal per categorie.</p>
@@ -124,11 +125,11 @@
                     </ul>
                 </div>
                 <section class="bg-sky-50 border border-sky-200 rounded-lg mt-6 p-4">
-                    <h3 class="text-lg font-bold mb-2">Meer weten?</h3>
+                    <h2 class="text-lg font-bold mb-2">Meer weten?</h2>
                     <p class="text-sm mb-4 leading-relaxed">Heb je vragen over één van deze projecten of zoekt u een
                         gemotiveerde stagiair?
                     </p>
-                    <a href="contact.html " class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 
+                    <a href="contact.html" class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 
                         ">Neem contact op</a>
                 </section>
 
