@@ -25,134 +25,146 @@
     <link rel="stylesheet" href="css/style.css">
 
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 flex flex-col min-h-screen">
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sky-800">Ga
+        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white dark:focus:bg-gray-800 focus:px-4 focus:py-2 focus:text-sky-800 dark:focus:text-sky-300">Ga
         naar de inhoud</a>
 
     <div class="max-w-7xl mx-auto px-4 py-6 w-full flex-1 flex flex-col justify-between">
 
-
         <header
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
             <img src="assets/images/updated-logo.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
-                class="h-20">
+                class="h-20 dark:hidden">
+            <img src="assets/images/updated-logo-dark.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
+                class="hidden h-20 dark:block">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100  md:hidden ">Menu</label>
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 md:hidden">Menu</label>
+            <div
+                class="hidden w-full peer-checked:flex flex-col items-center gap-3 pt-3 border-t border-gray-200 dark:border-gray-700 md:grid md:grid-cols-3 md:items-center">
 
-            <nav class=" hidden w-full peer-checked:block md:block pt-3 border-t border-gray-200"
-                aria-label="Hoofdmenu">
-                <ul class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
-                    <li>
-                        <a href="index.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
-                    </li>
-                    <li class="relative group flex flex-col items-center">
+                <button type="button" id="modus-knop"
+                    class="md:justify-self-start rounded-lg bg-sky-100 dark:bg-sky-900 px-3 py-1.5 text-sm font-medium text-gray-900 dark:text-gray-100 hover:bg-sky-200 dark:hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
+                    Donkere modus
+                </button>
 
-                        <a href="portfolio.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100   focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
+                <nav class="md:justify-self-center" aria-label="Hoofdmenu">
+                    <ul
+                        class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
+                        <li>
+                            <a href="index.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
+                        </li>
+                        <li class="relative group flex flex-col items-center">
+                            <a href="portfolio.html"
+                                class="block px-4 py-2 rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-900 dark:text-sky-100 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Portfolio</a>
 
-                        <ul
-                            class="hidden group-hover:block group-focus-within:block md:absolute top-full rounded-lg border border-gray-200 bg-white p-2 shadow-lg z-10">
-                            <li><a href="project-webwiz.html" aria-current="page"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold hover:bg-gray-100">WebWiz</a>
-                            </li>
-                            <li><a href="project-tech-nieuws.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Tech
-                                    Nieuws API</a></li>
-                            <li><a href="project-linux-schijfbeheer.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Linux
-                                    Schijfbeheer</a></li>
-                            <li><a href="project-active-directory.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Active
-                                    Directory</a></li>
-                            <li><a href="project-diy-iot.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">DIY
-                                    IoT-project</a></li>
-                            <li><a href="project-homelab-server.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Homelab-server</a>
-                            </li>
-                        </ul>
-
-
-                    </li>
-                    <li>
-                        <a href="contact.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
-                    </li>
-                </ul>
-            </nav>
+                            <ul
+                                class="hidden group-hover:block group-focus-within:block md:absolute md:top-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 shadow-lg z-10">
+                                <li><a href="project-webwiz.html" aria-current="page"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-900 dark:text-sky-100 font-semibold">WebWiz</a>
+                                </li>
+                                <li><a href="project-tech-nieuws.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Tech
+                                        Nieuws API</a></li>
+                                <li><a href="project-linux-schijfbeheer.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Linux
+                                        Schijfbeheer</a></li>
+                                <li><a href="project-active-directory.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Active
+                                        Directory</a></li>
+                                <li><a href="project-diy-iot.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">DIY
+                                        IoT-project</a></li>
+                                <li><a href="project-homelab-server.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Homelab-server</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
         </header>
 
         <div class="grid grid-cols-1 md:grid-cols-4 items-start gap-8 mb-8">
 
             <main id="inhoud"
-                class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
+                class="md:col-span-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
                 <div>
-                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">WebWiz
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-2">
+                        WebWiz
                     </h1>
-                    <p class="text-sm text-gray-500">Gepubliceerd in 2026</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">Gepubliceerd in 2026</p>
                 </div>
 
-                <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+                <div class="overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm">
                     <img src="assets/images/webwiz-foto.jpg"
                         alt="Netwerkschema van het Webwiz-project met allerlei toestellen die samen verbonden zijn."
                         width="1181" height="666" class="h-120 w-full object-cover">
                 </div>
 
                 <section class="pt-2">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Beschrijving</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base mb-4">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Beschrijving</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base mb-4">
                         Voor het vak Datacom & Netwerken ontwierpen we in duo een gestructureerd bekabeld netwerk voor
                         de nieuwe kantoorverdieping (4e verdieping) van WebWiz. Het doel was om een veilige, afgesloten
                         en
                         toekomstbestendige infrastructuur te voorzien voor 24 werkplekken, waarbij alle end devices
                         single homed zijn:
                     </p>
-                    <ul class="list-disc pl-6 space-y-1 text-gray-600 text-sm md:text-base">
-                        <li><strong class="font-semibold text-gray-900">20 desktops</strong> (vaste werkplekken)</li>
-                        <li><strong class="font-semibold text-gray-900">10 laptops</strong> (4 vaste kantoorlaptops met
-                            zowel bedrade als draadloze verbinding, en 6 draadloze uitleenlaptops)</li>
-                        <li><strong class="font-semibold text-gray-900">24 VoIP-telefoons</strong> (1 netwerktelefoon
-                            per werkplek)</li>
-                        <li><strong class="font-semibold text-gray-900">6 MFP-printers</strong> verspreid over de
-                            verdieping</li>
-                        <li><strong class="font-semibold text-gray-900">2 on-premise servers</strong> in een afgesloten
-                            ruimte</li>
+                    <ul class="list-disc pl-6 space-y-1 text-gray-600 dark:text-gray-300 text-sm md:text-base">
+                        <li><strong class="font-semibold text-gray-900 dark:text-gray-100">20 desktops</strong> (vaste
+                            werkplekken)</li>
+                        <li><strong class="font-semibold text-gray-900 dark:text-gray-100">10 laptops</strong> (4 vaste
+                            kantoorlaptops met zowel bedrade als draadloze verbinding, en 6 draadloze uitleenlaptops)
+                        </li>
+                        <li><strong class="font-semibold text-gray-900 dark:text-gray-100">24 VoIP-telefoons</strong> (1
+                            netwerktelefoon per werkplek)</li>
+                        <li><strong class="font-semibold text-gray-900 dark:text-gray-100">6 MFP-printers</strong>
+                            verspreid over de verdieping</li>
+                        <li><strong class="font-semibold text-gray-900 dark:text-gray-100">2 on-premise servers</strong>
+                            in een afgesloten ruimte</li>
                     </ul>
                 </section>
 
-                <section class="pt-2 border-t border-gray-100">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Aanpak</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                <section class="pt-2 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Aanpak</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base">
                         Binnen ons duo was ik verantwoordelijk voor het <strong
-                            class="font-semibold text-gray-900">bekabelingsplan</strong> in Cisco Packet Tracer en de
-                        <strong class="font-semibold text-gray-900">aankooplijst</strong>. Ik voorzag een afgesloten
-                        serverruimte met één centraal rack en tekende de bekabeling met bend points langs de
-                        kabeldragers, waarbij elk traject ruim onder de 100 meter bleef. Daarnaast stelde ik een
+                            class="font-semibold text-gray-900 dark:text-gray-100">bekabelingsplan</strong> in Cisco
+                        Packet Tracer en de
+                        <strong class="font-semibold text-gray-900 dark:text-gray-100">aankooplijst</strong>. Ik voorzag
+                        een afgesloten serverruimte met één centraal rack en tekende de bekabeling met bend points langs
+                        de kabeldragers, waarbij elk traject ruim onder de 100 meter bleef. Daarnaast stelde ik een
                         gedetailleerde aankooplijst op van 19 artikelen (€ 5.222,59) inclusief eenheidsprijzen en
                         technische datasheets.
                     </p>
                 </section>
 
-                <section class="pt-2 border-t border-gray-100">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Resultaat</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base mb-4">
+                <section class="pt-2 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Resultaat</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base mb-4">
                         Het volledige project behaalde een score van <strong
-                            class="font-semibold text-gray-900">11/20</strong>, met <strong
-                            class="font-semibold text-gray-900">3/5</strong> voor zowel mijn bekabelingsplan als mijn
-                        aankooplijst. De lector prees de correcte prijsberekeningen, de strakke kabeltrajecten en de
-                        ruime reserve op de patchpanelen. Als concrete leerpunten voor een volgend project neem ik mee:
+                            class="font-semibold text-gray-900 dark:text-gray-100">11/20</strong>, met <strong
+                            class="font-semibold text-gray-900 dark:text-gray-100">3/5</strong> voor zowel mijn
+                        bekabelingsplan als mijn aankooplijst. De lector prees de correcte prijsberekeningen, de strakke
+                        kabeltrajecten en de ruime reserve op de patchpanelen. Als concrete leerpunten voor een volgend
+                        project neem ik mee:
                     </p>
-                    <ul class="list-disc pl-6 space-y-1 text-gray-600 text-sm md:text-base">
+                    <ul class="list-disc pl-6 space-y-1 text-gray-600 dark:text-gray-300 text-sm md:text-base">
                         <li>Enkel actieve patchpanelpoorten doorpatchen naar een switchpoort.</li>
-                        <li>Kiezen voor <strong class="font-semibold text-gray-900">1 Gbps-switches</strong> in plaats
-                            van 100 Mbps-poorten.</li>
+                        <li>Kiezen voor <strong class="font-semibold text-gray-900 dark:text-gray-100">1
+                                Gbps-switches</strong> in plaats van 100 Mbps-poorten.</li>
                         <li>Het aantal outlets in het bekabelingsplan exact afstemmen op de aantallen in de
                             aankooplijst.</li>
                     </ul>
@@ -160,56 +172,59 @@
             </main>
 
             <aside
-                class="bg-white border border-gray-200 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
+                class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
                 <section>
-                    <h2 class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-300">Project Info</h2>
+                    <h2
+                        class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 pb-2 border-b border-gray-300 dark:border-gray-700">
+                        Project Info</h2>
 
-                    <ul class=" text-sm">
-                        <li class="text-gray-900 pb-2"><strong>Jaar:</strong> 2026</li>
-                        <li class="text-gray-900 pb-2"><strong>Rol:</strong> Netwerkbeheerder</li>
-                        <li class="text-gray-900 pb-2"><strong>Duur:</strong> 2 weken</li>
-                        <li class="text-gray-900 pb-2"><strong>Type:</strong> Groepswerk</li>
+                    <ul class="text-sm">
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Jaar:</strong> 2026</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Rol:</strong> Netwerkbeheerder</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Duur:</strong> 2 weken</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Type:</strong> Groepswerk</li>
                     </ul>
                 </section>
 
-                <section class="pt-4 border-t border-gray-300">
-                    <h2 class="font-semibold text-gray-900 text-base mb-3">Gebruikte tools</h2>
+                <section class="pt-4 border-t border-gray-300 dark:border-gray-700">
+                    <h2 class="font-semibold text-gray-900 dark:text-gray-100 text-base mb-3">Gebruikte tools</h2>
                     <ul class="flex flex-wrap gap-2">
                         <li
-                            class="px-2 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-2 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Cisco Packet Tracer</li>
                         <li
-                            class="px-2 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-2 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Microsoft Excel</li>
                         <li
-                            class="px-2 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-2 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Microsoft Word
                         </li>
                     </ul>
                 </section>
 
-                <section class="bg-sky-50 border border-sky-200 rounded-lg mt-6 p-4">
-                    <h2 class="text-lg font-bold mb-2">Meer weten?</h2>
-                    <p class="text-sm mb-4 leading-relaxed">Heb je vragen over dit project of zoek je een
-                        gemotiveerde stagiair?
+                <section
+                    class="bg-sky-50 dark:bg-sky-950 border border-sky-200 dark:border-sky-800 rounded-lg mt-6 p-4">
+                    <h2 class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Meer weten?</h2>
+                    <p class="text-sm text-gray-700 dark:text-gray-300 mb-4 leading-relaxed">Heb je vragen over dit
+                        project of zoek je een gemotiveerde stagiair?
                     </p>
-                    <a href="contact.html" class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 
-                        ">Neem contact op</a>
+                    <a href="contact.html"
+                        class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Neem
+                        contact op</a>
                 </section>
             </aside>
 
         </div>
 
-
         <footer
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
-            <p>&copy; 2026 Aïssa Assayad. Alle rechten voorbehouden.</p>
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600 dark:text-gray-300">
+            <p>&copy; <span data-jaar>2026</span> Aïssa Assayad. Alle rechten voorbehouden.</p>
             <ul class="flex gap-4">
                 <li><a href="index.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
                 </li>
                 <li><a href="contact.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
                 </li>
             </ul>
         </footer>
@@ -217,3 +232,7 @@
 </body>
 
 </html>
+```[cite: 82]
+
+Alle 9 HTML-pagina's zijn nu voorzien van dark mode. Heb je ook al een `404.html`-pagina of `js/dark-mode.js` klaarstaan
+die je wilt laten nakijken?

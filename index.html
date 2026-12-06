@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
         rel="stylesheet">
-        
+
     <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -26,87 +26,101 @@
     <link rel="stylesheet" href="css/style.css">
 
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 flex flex-col min-h-screen">
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sky-800">Ga
+        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white dark:focus:bg-gray-800 focus:px-4 focus:py-2 focus:text-sky-800 dark:focus:text-sky-300">Ga
         naar de inhoud</a>
 
     <div class="max-w-7xl mx-auto px-4 py-6 w-full flex-1 flex flex-col justify-between">
 
 
         <header
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
             <img src="assets/images/updated-logo.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
-                class="h-20">
+                class="h-20 dark:hidden">
+            <img src="assets/images/updated-logo-dark.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
+                class="hidden h-20 dark:block">
 
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100  md:hidden ">Menu</label>
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700  md:hidden ">Menu</label>
+            <div
+                class="hidden w-full peer-checked:flex flex-col items-center gap-3 pt-3 border-t border-gray-200 dark:border-gray-700 md:grid md:grid-cols-3 md:items-center">
 
-            <nav class=" hidden w-full peer-checked:block md:block pt-3 border-t border-gray-200"
-                aria-label="Hoofdmenu">
-                <ul class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
-                    <li>
-                        <a href="index.html" aria-current="page"
-                            class="block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
-                    </li>
-                    <li class="relative group flex flex-col items-center">
+                <button type="button" id="modus-knop"
+                    class="md:justify-self-start rounded-lg bg-sky-100 dark:bg-sky-900 px-3 py-1.5 text-sm font-medium text-gray-900 dark:text-gray-100 hover:bg-sky-200 dark:hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
+                    Donkere modus
+                </button>
 
-                        <a href="portfolio.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
+                <nav class="md:justify-self-center" aria-label="Hoofdmenu">
 
-                        <ul
-                            class="hidden group-hover:block group-focus-within:block md:absolute md:top-full rounded-lg border border-gray-200 bg-white p-2 shadow-lg z-10 ">
-                            <li><a href="project-webwiz.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
-                            </li>
-                            <li><a href="project-tech-nieuws.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Tech
-                                    Nieuws API</a></li>
-                            <li><a href="project-linux-schijfbeheer.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Linux
-                                    Schijfbeheer</a></li>
-                            <li><a href="project-active-directory.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Active
-                                    Directory</a></li>
-                            <li><a href="project-diy-iot.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">DIY
-                                    IoT-project</a></li>
-                            <li><a href="project-homelab-server.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Homelab-server</a>
-                            </li>
-                        </ul>
+                    <ul
+                        class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
+                        <li>
+                            <a href="index.html" aria-current="page"
+                                class="block px-4 py-2 rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-900 dark:text-sky-100 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
+                        </li>
+                        <li class="relative group flex flex-col items-center">
+
+                            <a href="portfolio.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Portfolio</a>
+
+                            <ul
+                                class="hidden group-hover:block group-focus-within:block md:absolute md:top-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 shadow-lg z-10 ">
+                                <li><a href="project-webwiz.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">WebWiz</a>
+                                </li>
+                                <li><a href="project-tech-nieuws.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Tech
+                                        Nieuws API</a></li>
+                                <li><a href="project-linux-schijfbeheer.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Linux
+                                        Schijfbeheer</a></li>
+                                <li><a href="project-active-directory.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Active
+                                        Directory</a></li>
+                                <li><a href="project-diy-iot.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">DIY
+                                        IoT-project</a></li>
+                                <li><a href="project-homelab-server.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Homelab-server</a>
+                                </li>
+                            </ul>
 
 
-                    </li>
-                    <li>
-                        <a href="contact.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
-                    </li>
-                </ul>
-            </nav>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
         </header>
 
         <div class="grid grid-cols-1 md:grid-cols-4 items-start gap-8 mb-8">
 
             <main id="inhoud"
-                class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-8">
+                class="md:col-span-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-8">
 
                 <section class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
                     <img src="assets/images/pf.webp" alt="Profielfoto van Aïssa Assayad" width="155" height="199"
-                        class="mt-8 size-28 rounded-full object-cover border-4 border-sky-100 shadow-md shrink-0 ">
+                        class="mt-8 size-28 rounded-full object-cover border-4 border-sky-100 dark:border-sky-900 shadow-md shrink-0 ">
                     <div>
                         <span
-                            class="px-2 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-full mb-2 border border-sky-200 ">Graduaat
+                            class="px-2 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-full mb-2 border border-sky-200 dark:border-sky-800 ">Graduaat
                             Student</span>
-                        <h1 class="mt-2 text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-3">Student
+                        <h1
+                            class="mt-2 text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-3 dark:text-gray-100">
+                            Student
                             Systeem
                             & Netwerkbeheer</h1>
-                        <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                        <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base">
                             Mijn naam is Aïssa Assayad en ik volg de graduaatsopleiding Systeem- en Netwerkbeheer
                             aan de AP Hogeschool Antwerpen. Ik vind de IT-wereld enorm boeiend en leer graag nieuwe
                             technologieën. Deze portfolio dient als een logboek van mijn groei: van de eerste
@@ -115,43 +129,47 @@
                     </div>
                 </section>
 
-                <section class="pt-6 border-t border-gray-100">
-                    <h2 class="text-lg font-bold text-gray-900 mb-4">Momenteel aan het leren</h2>
-                    <p class="text-sm text-gray-600 mb-4">De technologieën en tools die ik momenteel aan het leren ben:
+                <section class="pt-6 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-lg font-bold text-gray-900 mb-4 dark:text-gray-100">Momenteel aan het leren</h2>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">De technologieën en tools die ik momenteel
+                        aan het leren ben:
                     </p>
                     <ul class="flex flex-wrap gap-2">
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             Python</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             VMware</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             Linux</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             HTML5</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             Tailwind CSS</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             Packet Tracer</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-800 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 shadow-sm">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-800 dark:text-sky-300 rounded-lg text-xs md:text-sm font-semibold border border-sky-200 dark:border-sky-800 shadow-sm">
                             Powershell</li>
                     </ul>
                 </section>
 
-                <section class="pt-6 border-t border-gray-100">
-                    <h2 class="text-lg font-bold text-gray-900 mb-4">Mijn focus &amp; stageprofiel</h2>
+                <section class="pt-6 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-lg font-bold text-gray-900 mb-4 dark:text-gray-100">Mijn focus &amp; stageprofiel
+                    </h2>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <section
-                            class="bg-white border border-gray-200 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300">
-                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700">Aanpak</p>
-                            <h3 class="text-base font-bold text-gray-900">Praktijkgericht &amp; nauwkeurig</h3>
-                            <p class="text-sm text-gray-600 leading-relaxed">
+                            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300 dark:hover:border-sky-600">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">
+                                Aanpak</p>
+                            <h3 class="text-base font-bold text-gray-900 dark:text-gray-100">Praktijkgericht &amp;
+                                nauwkeurig</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
                                 Ik bouw graag aan stabiele netwerken en betrouwbare servers. Van het uittekenen van een
                                 gestructureerd bekabelingsplan tot het automatiseren van beheertaken met Python en
                                 PowerShell: ik test alles eerst grondig in een virtuele labomgeving.
@@ -159,10 +177,11 @@
                         </section>
 
                         <section
-                            class="bg-white border border-gray-200 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300">
-                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700">Doel</p>
-                            <h3 class="text-base font-bold text-gray-900">Op zoek naar een stage</h3>
-                            <p class="text-sm text-gray-600 leading-relaxed">
+                            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300 dark:hover:border-sky-600">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">Doel
+                            </p>
+                            <h3 class="text-base font-bold text-gray-900 dark:text-gray-100">Op zoek naar een stage</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
                                 Als graduaatsstudent aan AP Hogeschool kijk ik ernaar uit om mijn kennis in te zetten in
                                 een echte IT-omgeving. Ik zoek een leerrijke stageplek waar ik kan meedraaien in
                                 systeembeheer, netwerkinfrastructuur of cloudbeheer.
@@ -171,19 +190,21 @@
                     </div>
                 </section>
 
-                <section class="pt-6 border-t border-gray-100">
-                    <h2 class="text-lg font-bold text-gray-900 mb-4">Uitgelicht project</h2>
-                    <p class="text-sm text-gray-600 mb-4">Een recent project waaraan ik gewerkt heb:</p>
+                <section class="pt-6 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-lg font-bold text-gray-900 mb-4 dark:text-gray-100">Uitgelicht project</h2>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Een recent project waaraan ik gewerkt heb:
+                    </p>
 
                     <article
-                        class="bg-white border border-gray-200 p-5 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 hover:border-sky-300">
+                        class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-5 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 hover:border-sky-300 dark:hover:border-sky-600">
                         <div>
                             <h3 class="font-bold  text-base mb-1">Technieuws API</h3>
-                            <p class="text-sm text-gray-600">Een opdracht van het vak Datacom & Netwerken, binnen mijn
+                            <p class="text-sm text-gray-600 dark:text-gray-300">Een opdracht van het vak Datacom &
+                                Netwerken, binnen mijn
                                 graduaatsopleiding.</p>
                         </div>
                         <a href="project-tech-nieuws.html"
-                            class="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">
+                            class="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
                             Bekijk project
                         </a>
                     </article>
@@ -191,9 +212,11 @@
             </main>
 
             <aside
-                class="bg-white border border-gray-200 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
+                class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
                 <section>
-                    <h2 class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-300">Skills</h2>
+                    <h2
+                        class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-300 dark:border-gray-700 dark:text-gray-100">
+                        Skills</h2>
                     <ul class="text-sm">
                         <li class="flex items-center gap-2 pb-2">
                             <span class="w-2 h-2 rounded-full bg-sky-500"></span>
@@ -210,30 +233,33 @@
                     </ul>
                 </section>
 
-                <section class="pt-2 border-t border-gray-100">
-                    <h2 class="text-lg font-bold text-gray-900 mb-3 pb-2 border-b border-gray-300">Sterktes</h2>
-                    <ul class="text-sm text-gray-600">
+                <section class="pt-2 border-t border-gray-100 dark:border-gray-700">
+                    <h2
+                        class="text-lg font-bold text-gray-900 mb-3 pb-2 border-b border-gray-300 dark:border-gray-700 dark:text-gray-100">
+                        Sterktes</h2>
+                    <ul class="text-sm text-gray-600 dark:text-gray-300">
                         <li class="flex items-center gap-2 pb-2">
-                            <span class="text-sky-600 font-bold">✓</span>
+                            <span class="text-sky-600 dark:text-sky-400 font-bold">✓</span>
                             <p>Teamplayer</p>
                         </li>
                         <li class="flex items-center gap-2 pb-2">
-                            <span class="text-sky-600 font-bold">✓</span>
+                            <span class="text-sky-600 dark:text-sky-400 font-bold">✓</span>
                             <p>Leergierig</p>
                         </li>
                         <li class="flex items-center gap-2">
-                            <span class="text-sky-600 font-bold">✓</span>
+                            <span class="text-sky-600 dark:text-sky-400 font-bold">✓</span>
                             <p>Probleemoplossend</p>
                         </li>
                     </ul>
                 </section>
 
-                <section class="bg-sky-50 border border-sky-200 rounded-lg mt-6 p-4">
+                <section
+                    class="bg-sky-50 dark:bg-sky-950 border border-sky-200 dark:border-sky-800 rounded-lg mt-6 p-4">
                     <h2 class="text-lg font-bold mb-2">Meer weten?</h2>
                     <p class="text-sm mb-4 leading-relaxed">Heb je vragen over mij of zoek je een
                         gemotiveerde stagiair?
                     </p>
-                    <a href="contact.html" class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 
+                    <a href="contact.html" class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 dark:hover:border-sky-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 
                         ">Neem contact op</a>
                 </section>
             </aside>
@@ -242,14 +268,14 @@
 
 
         <footer
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600 dark:text-gray-300">
             <p>&copy; 2026 Aïssa Assayad. Alle rechten voorbehouden.</p>
             <ul class="flex gap-4">
                 <li><a href="index.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
                 </li>
                 <li><a href="contact.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
                 </li>
             </ul>
         </footer>

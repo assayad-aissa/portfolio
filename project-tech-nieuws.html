@@ -27,90 +27,100 @@
     <script defer src="js/nieuws.js"></script>
     <script defer src="js/menu.js"></script>
     <script defer src="js/lightbox.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 
-<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 flex flex-col min-h-screen">
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sky-800">Ga
+        class="sr-only focus:not-sr-only focus:absolute focus:rounded-lg focus:bg-white dark:focus:bg-gray-800 focus:px-4 focus:py-2 focus:text-sky-800 dark:focus:text-sky-300">Ga
         naar de inhoud</a>
 
     <div class="max-w-7xl mx-auto px-4 py-6 w-full flex-1 flex flex-col justify-between">
 
-
         <header
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 mb-8 flex flex-col items-center text-center gap-4">
             <img src="assets/images/updated-logo.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
-                class="h-20">
+                class="h-20 dark:hidden">
+            <img src="assets/images/updated-logo-dark.svg" alt="Logo van Aïssa Assayad" width="320" height="140"
+                class="hidden h-20 dark:block">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
-                class="cursor-pointer rounded-lg border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100  md:hidden ">Menu</label>
+                class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 md:hidden">Menu</label>
+            <div
+                class="hidden w-full peer-checked:flex flex-col items-center gap-3 pt-3 border-t border-gray-200 dark:border-gray-700 md:grid md:grid-cols-3 md:items-center">
 
-            <nav class=" hidden w-full peer-checked:block md:block pt-3 border-t border-gray-200"
-                aria-label="Hoofdmenu">
-                <ul class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
-                    <li>
-                        <a href="index.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
-                    </li>
-                    <li class="relative group flex flex-col items-center">
+                <button type="button" id="modus-knop"
+                    class="md:justify-self-start rounded-lg bg-sky-100 dark:bg-sky-900 px-3 py-1.5 text-sm font-medium text-gray-900 dark:text-gray-100 hover:bg-sky-200 dark:hover:bg-sky-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
+                    Donkere modus
+                </button>
 
-                        <a href="portfolio.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Portfolio</a>
+                <nav class="md:justify-self-center" aria-label="Hoofdmenu">
+                    <ul
+                        class="flex flex-col md:flex-row justify-center items-center gap-2 sm:gap-4 text-sm md:text-base">
+                        <li>
+                            <a href="index.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
+                        </li>
+                        <li class="relative group flex flex-col items-center">
+                            <a href="portfolio.html"
+                                class="block px-4 py-2 rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-900 dark:text-sky-100 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Portfolio</a>
 
-                        <ul
-                            class="hidden group-hover:block group-focus-within:block md:absolute top-full rounded-lg border border-gray-200 bg-white p-2 shadow-lg z-10">
-                            <li><a href="project-webwiz.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">WebWiz</a>
-                            </li>
-                            <li><a href="project-tech-nieuws.html" aria-current="page"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg bg-sky-100 text-sky-900 font-semibold hover:bg-gray-100">Tech
-                                    Nieuws API</a></li>
-                            <li><a href="project-linux-schijfbeheer.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Linux
-                                    Schijfbeheer</a></li>
-                            <li><a href="project-active-directory.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Active
-                                    Directory</a></li>
-                            <li><a href="project-diy-iot.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">DIY
-                                    IoT-project</a></li>
-                            <li><a href="project-homelab-server.html"
-                                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">Homelab-server</a>
-                            </li>
-                        </ul>
-
-
-                    </li>
-                    <li>
-                        <a href="contact.html"
-                            class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
-                    </li>
-                </ul>
-            </nav>
+                            <ul
+                                class="hidden group-hover:block group-focus-within:block md:absolute md:top-full rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-2 shadow-lg z-10">
+                                <li><a href="project-webwiz.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">WebWiz</a>
+                                </li>
+                                <li><a href="project-tech-nieuws.html" aria-current="page"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg bg-sky-100 dark:bg-sky-900 text-sky-900 dark:text-sky-100 font-semibold">Tech
+                                        Nieuws API</a></li>
+                                <li><a href="project-linux-schijfbeheer.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Linux
+                                        Schijfbeheer</a></li>
+                                <li><a href="project-active-directory.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Active
+                                        Directory</a></li>
+                                <li><a href="project-diy-iot.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">DIY
+                                        IoT-project</a></li>
+                                <li><a href="project-homelab-server.html"
+                                        class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700">Homelab-server</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
         </header>
 
         <div class="grid grid-cols-1 md:grid-cols-4 items-start gap-8 mb-8">
 
             <main id="inhoud"
-                class="md:col-span-3 bg-white border border-gray-200 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
+                class="md:col-span-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
                 <div>
-                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 mb-2">Tech Nieuws API
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-2">
+                        Tech Nieuws API
                     </h1>
-                    <p class="text-sm text-gray-500">Gepubliceerd in 2026</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">Gepubliceerd in 2026</p>
                 </div>
 
                 <section aria-labelledby="slideshow-titel">
-                    <h2 id="slideshow-titel" class="text-xl font-bold text-gray-900 mb-3">Project in beeld</h2>
+                    <h2 id="slideshow-titel" class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Project in
+                        beeld</h2>
                     <div tabindex="0" role="region" aria-label="Afbeeldingen van het Tech Nieuws API-project"
-                        class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-xl border border-gray-200 shadow-sm motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">
+                        class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
 
                         <figure id="dia-1" class="w-full shrink-0 snap-center">
                             <img src="assets/images/json-voorbeeld.webp"
                                 alt="Voorbeeld van de JSON-respons in Postman na een GET-request naar het Hacker News endpoint."
                                 width="775" height="396" fetchpriority="high" class="aspect-video w-full object-cover">
-                            <figcaption class="p-3 text-sm text-gray-700 bg-gray-50">
+                            <figcaption
+                                class="p-3 text-sm text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-900">
                                 Dia 1 van 3: De JSON-gegevens testen via het /search-endpoint in Postman.
                             </figcaption>
                         </figure>
@@ -119,7 +129,8 @@
                             <img src="assets/images/uitleg-werking-javascript.webp"
                                 alt="Overzicht van de gebruikte JavaScript-termen en functies zoals fetch en textContent."
                                 width="650" height="355" loading="lazy" class="aspect-video w-full object-cover">
-                            <figcaption class="p-3 text-sm text-gray-700 bg-gray-50">
+                            <figcaption
+                                class="p-3 text-sm text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-900">
                                 Dia 2 van 3: Samenvatting van de JavaScript-logica voor het ophalen en filteren van
                                 artikels.
                             </figcaption>
@@ -129,156 +140,162 @@
                             <button type="button" data-groot="assets/images/api-documentatie.webp"
                                 data-alt="Documentatie van de Hacker News Algolia API met GET-endpoints en parameters zoals query, tags en page."
                                 aria-label="Vergroot de afbeelding: documentatie van de Algolia API"
-                                class="block w-full cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">
+                                class="block w-full cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
                                 <img src="assets/images/api-documentatie.webp"
                                     alt="Documentatie van de Hacker News Algolia API met GET-endpoints en parameters zoals query, tags en page."
                                     width="1582" height="872" loading="lazy" class="aspect-video w-full object-cover">
                             </button>
                             <figcaption
-                                class="p-3 text-sm text-gray-700 bg-gray-50 flex items-center justify-between gap-2">
+                                class="p-3 text-sm text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-900 flex items-center justify-between gap-2">
                                 <span>Dia 3 van 3: De documentatie van de Algolia API met beschikbare
                                     zoekparameters.</span>
-                                <span class="text-xs font-semibold text-sky-700">Klik om te vergroten</span>
+                                <span class="text-xs font-semibold text-sky-700 dark:text-sky-300">Klik om te
+                                    vergroten</span>
                             </figcaption>
                         </figure>
                     </div>
                     <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
                         <a href="#dia-1"
-                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 font-semibold hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"><span
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-gray-100 font-semibold hover:bg-gray-300 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300"><span
                                 class="sr-only">Dia </span>1</a>
                         <a href="#dia-2"
-                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 font-semibold hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"><span
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-gray-100 font-semibold hover:bg-gray-300 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300"><span
                                 class="sr-only">Dia </span>2</a>
                         <a href="#dia-3"
-                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 font-semibold hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"><span
+                            class="flex size-10 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-gray-100 font-semibold hover:bg-gray-300 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300"><span
                                 class="sr-only">Dia </span>3</a>
                     </nav>
                 </section>
 
                 <section class="pt-2">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Beschrijving</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">
-                        Voor het vak <strong class="font-semibold text-gray-900">Webtechnologie</strong> bouwde ik een
-                        webtoepassing die actuele technologieberichten ophaalt via de publieke Hacker News API. Het doel
-                        was om live JSON-gegevens te verwerken en overzichtelijk weer te geven zonder betaalmuren.
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Beschrijving</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base">
+                        Voor het vak <strong
+                            class="font-semibold text-gray-900 dark:text-gray-100">Webtechnologie</strong>
+                        bouwde ik een webtoepassing die actuele technologieberichten ophaalt via de publieke Hacker News
+                        API. Het doel was om live JSON-gegevens te verwerken en overzichtelijk weer te geven zonder
+                        betaalmuren.
                     </p>
                 </section>
 
-                <section class="pt-2 border-t border-gray-100">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Aanpak</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">
-                        Ik testte eerst het <strong class="font-semibold text-gray-900">/search</strong>-endpoint in
-                        Postman en bouwde daarna een apart JavaScript-bestand met <code
-                            class="font-semibold text-gray-900">fetch()</code>. Met een eigen filterfunctie sluit ik
-                        bekende betaalmuur-domeinen uit en beperk ik het overzicht tot vijf vrije artikels.
+                <section class="pt-2 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Aanpak</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base">
+                        Ik testte eerst het <strong
+                            class="font-semibold text-gray-900 dark:text-gray-100">/search</strong>-endpoint in Postman
+                        en bouwde daarna een apart JavaScript-bestand met <code
+                            class="font-semibold text-gray-900 dark:text-gray-100">fetch()</code>. Met een eigen
+                        filterfunctie sluit ik bekende betaalmuur-domeinen uit en beperk ik het overzicht tot vijf vrije
+                        artikels.
                     </p>
                 </section>
 
-                <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
-                    <img src="assets/images/uitleg-werking-javascript.webp"
-                        alt="Een korte samenvatting van de JavaScript termen en waarvoor ze gebruikt worden in mijn project."
-                        width="650" height="355" class="h-120 w-full object-cover">
-                </div>
-
-                <section class="pt-2 border-t border-gray-100">
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Resultaat</h2>
-                    <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                <section class="pt-2 border-t border-gray-100 dark:border-gray-700">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Resultaat</h2>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-sm md:text-base">
                         De pagina toont bij het laden meteen vijf recente tech-artikels met klikbare titel, auteur en
-                        publicatiedatum. Dankzij <strong class="font-semibold text-gray-900">textContent</strong> en een
+                        publicatiedatum. Dankzij <strong
+                            class="font-semibold text-gray-900 dark:text-gray-100">textContent</strong> en een
                         HTML-sjabloon blijft de toepassing beschermd tegen XSS en vangt ze laad- en foutstatussen netjes
                         op.
                     </p>
                 </section>
 
                 <section>
-                    <h2 class="text-xl font-bold text-gray-900 mb-2">Live demonstratie: Actueel Tech Nieuws</h2>
-                    <p id="melding" role="status" class="text-sm text-gray-600 mb-4">Nieuws laden...</p>
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2">Live demonstratie: Actueel Tech
+                        Nieuws</h2>
+                    <p id="melding" role="status" class="text-sm text-gray-600 dark:text-gray-300 mb-4">Nieuws laden...
+                    </p>
                     <div id="lijst" class="space-y-3"></div>
-                    <p class="mt-4 text-xs text-gray-500">Bron: Hacker News (Algolia API)</p>
+                    <p class="mt-4 text-xs text-gray-500 dark:text-gray-400">Bron: Hacker News (Algolia API)</p>
                 </section>
             </main>
 
             <aside
-                class="bg-white border border-gray-200 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
+                class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:sticky md:top-6 rounded-xl shadow-sm flex flex-col gap-6">
                 <section>
-                    <h2 class="text-lg font-bold text-gray-900 mb-4 pb-2 border-b border-gray-300">Project Info</h2>
+                    <h2
+                        class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 pb-2 border-b border-gray-300 dark:border-gray-700">
+                        Project Info</h2>
 
-                    <ul class=" text-sm">
-                        <li class="text-gray-900 pb-2"><strong>Jaar:</strong> 2026</li>
-                        <li class="text-gray-900 pb-2"><strong>Rol:</strong> Frontend & API-integratie</li>
-                        <li class="text-gray-900 pb-2"><strong>Duur:</strong> 3 weken</li>
-                        <li class="text-gray-900 pb-2"><strong>Type:</strong> Labo-opdracht</li>
+                    <ul class="text-sm">
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Jaar:</strong> 2026</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Rol:</strong> Frontend &
+                            API-integratie</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Duur:</strong> 3 weken</li>
+                        <li class="text-gray-900 dark:text-gray-200 pb-2"><strong>Type:</strong> Labo-opdracht</li>
                     </ul>
                 </section>
 
-                <section class="pt-4 border-t border-gray-300">
-                    <h2 class="font-semibold text-gray-900 text-base mb-3">Gebruikte tools</h2>
+                <section class="pt-4 border-t border-gray-300 dark:border-gray-700">
+                    <h2 class="font-semibold text-gray-900 dark:text-gray-100 text-base mb-3">Gebruikte tools</h2>
                     <ul class="flex flex-wrap gap-2">
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Postman</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Algolia API</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Javascript</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             HTML5</li>
                         <li
-                            class="px-3 py-1 bg-sky-50 text-sky-700 text-xs font-semibold rounded-lg border border-sky-200">
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
                             Tailwind CSS</li>
                     </ul>
                 </section>
 
-                <section class="bg-sky-50 border border-sky-200 rounded-lg mt-6 p-4">
-                    <h2 class="text-lg font-bold mb-2">Meer weten?</h2>
-                    <p class="text-sm mb-4 leading-relaxed">Heb je vragen over dit project of zoek je een
-                        gemotiveerde stagiair?
+                <section
+                    class="bg-sky-50 dark:bg-sky-950 border border-sky-200 dark:border-sky-800 rounded-lg mt-6 p-4">
+                    <h2 class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Meer weten?</h2>
+                    <p class="text-sm text-gray-700 dark:text-gray-300 mb-4 leading-relaxed">Heb je vragen over dit
+                        project of zoek je een gemotiveerde stagiair?
                     </p>
-                    <a href="contact.html" class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 hover:border-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 
-                        ">Neem contact op</a>
+                    <a href="contact.html"
+                        class="block px-6 py-2 text-center bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Neem
+                        contact op</a>
                 </section>
             </aside>
 
         </div>
 
-
         <footer
-            class="bg-white border border-gray-200 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
-            <p>&copy; 2026 Aïssa Assayad. Alle rechten voorbehouden.</p>
+            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-sm px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600 dark:text-gray-300">
+            <p>&copy; <span data-jaar>2026</span> Aïssa Assayad. Alle rechten voorbehouden.</p>
             <ul class="flex gap-4">
                 <li><a href="index.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Home</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Home</a>
                 </li>
                 <li><a href="contact.html"
-                        class="hover:text-sky-600 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">Contact</a>
+                        class="hover:text-sky-600 dark:hover:text-sky-300 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">Contact</a>
                 </li>
             </ul>
         </footer>
     </div>
 
     <template id="sjabloon">
-        <article class="rounded-xl border border-gray-200 bg-gray-50 p-4">
-            <h3 class="font-semibold text-gray-900">
+        <article class="rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900 p-4">
+            <h3 class="font-semibold text-gray-900 dark:text-gray-100">
                 <a href="#" data-veld="link" target="_blank" rel="noopener"
-                    class="text-sky-700 hover:text-sky-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 rounded"></a>
+                    class="text-sky-700 dark:text-sky-300 hover:text-sky-800 dark:hover:text-sky-200 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 rounded"></a>
             </h3>
-            <p class="mt-1 text-xs text-gray-600"> Auteur: <span data-veld="auteur"></span> &bull;
+            <p class="mt-1 text-xs text-gray-600 dark:text-gray-300"> Auteur: <span data-veld="auteur"></span> &bull;
                 <span data-veld="datum"></span>
             </p>
         </article>
     </template>
 
     <dialog id="lightbox" aria-labelledby="lightbox-titel"
-        class="m-auto w-11/12 max-w-7xl rounded-xl border border-gray-200 bg-white p-4 shadow-xl backdrop:bg-black/75">
+        class="m-auto w-11/12 max-w-7xl rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 shadow-xl backdrop:bg-black/75">
         <h2 id="lightbox-titel" class="sr-only">Vergrote afbeelding</h2>
         <img id="lightbox-afbeelding" src="assets/images/api-documentatie.webp" alt=""
             class="max-h-[85vh] w-full object-contain rounded-lg">
         <div class="mt-3 flex justify-end">
             <button type="button" id="lightbox-sluiten"
-                class="cursor-pointer rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600">
+                class="cursor-pointer rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
                 Sluiten
             </button>
         </div>
