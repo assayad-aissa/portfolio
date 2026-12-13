@@ -16,29 +16,29 @@
     {
         "titel": "Linux Schijfbeheer",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/afbeelding-3.jpg",
-        "alt": "De Linux terminal waarop een paar commando's op staan.",
+        "afbeelding": "assets/images/afbeelding-2.jpg",
+        "alt": "Rij serverracks met blauwe sfeerverlichting in een datacenter.",
         "link": "project-linux-schijfbeheer.html"
     },
     {
         "titel": "Active Directory",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/afbeelding-3.jpg",
-        "alt": "De Active Directory omgeving.",
+        "afbeelding": "assets/images/afbeelding-1.jpg",
+        "alt": "Close-up van blauwe UTP-netwerkkabels die zijn aangesloten op de poorten van een netwerkswitch.",
         "link": "project-active-directory.html"
     },
     {
         "titel": "DIY IoT",
         "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "assets/images/afbeelding-1.jpg",
-        "alt": "Het afgewerkt apparaat.",
+        "afbeelding": "assets/images/afbeelding-3.jpg",
+        "alt": "Macro-opname van de gouden contactpinnen van een processor.",
         "link": "project-diy-iot.html"
     },
     {
         "titel": "Homelab-server",
         "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "assets/images/afbeelding-2.jpg",
-        "alt": "De oude desktop-pc waar de homelab op draait.",
+        "alt": "Rij serverracks met blauwe sfeerverlichting in een datacenter.",
         "link": "project-homelab-server.html"
     }
 ]
