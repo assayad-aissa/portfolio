@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aïssa Assayad, student systeem- en netwerkbeheer - de projectpagina van Linux Schijfbeheer</title>
     <meta name="description"
-        content="Bekijk de details, gebruikte tools en mijn aanpak bij dit praktische project, genaamd Linux-Schijfbeheer">
+        content="Praktijkopdracht rond partities, ext4-bestandssystemen, LVM, disk-images met dd en SSH-overdracht op een Linux-server.">
 
     <link rel="canonical" href="https://aissa-assayad.netlify.app/project-linux-schijfbeheer.html">
 
@@ -15,7 +15,7 @@
     <meta property="og:site_name" content="Aïssa Assayad">
     <meta property="og:title" content="Linux Schijfbeheer — Aïssa Assayad">
     <meta property="og:description"
-        content="Praktijkopdracht rond partities, bestandssystemen en schijfbeheer in een Linux-serveromgeving.">
+        content="Praktijkopdracht rond partities, ext4-bestandssystemen, LVM en disk-images met dd in Linux.">
     <meta property="og:url" content="https://aissa-assayad.netlify.app/project-linux-schijfbeheer.html">
     <meta property="og:image" content="https://aissa-assayad.netlify.app/assets/images/delen-1200x630.jpg">
     <meta property="og:image:alt" content="Project Linux Schijfbeheer van Aïssa Assayad">
@@ -26,9 +26,9 @@
         "@context": "https://schema.org",
         "@type": "CreativeWork",
         "name": "Linux Schijfbeheer",
-        "description": "Praktijkopdracht rond partities, bestandssystemen en opslagbeheer op een Linux-server.",
+        "description": "Praktijkopdracht rond partities, ext4-bestandssystemen, LVM, disk-images met dd en SSH-overdracht op een Linux-server.",
         "url": "https://aissa-assayad.netlify.app/project-linux-schijfbeheer.html",
-        "image": "https://aissa-assayad.netlify.app/assets/images/delen-1200x630.jpg",
+        "image": "https://aissa-assayad.netlify.app/assets/images/linux-lsblk.webp",
         "inLanguage": "nl-BE",
         "author": {
             "@type": "Person",
@@ -56,6 +56,7 @@
     <link rel="stylesheet" href="css/style.css">
 
     <script defer src="js/menu.js"></script>
+    <script defer src="js/lightbox.js"></script>
 
 </head>
 
@@ -141,17 +142,119 @@
         <div class="grid grid-cols-1 lg:grid-cols-4 items-start gap-8 mb-8">
 
             <main id="inhoud"
-                class="lg:col-span-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6 md:min-h-140">
+                class="lg:col-span-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-6 md:p-8 rounded-xl shadow-sm flex flex-col gap-6">
                 <div>
-                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-8">
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 mb-2">
                         Linux Schijfbeheer
                     </h1>
-                    <p
-                        class="bg-sky-50 dark:bg-sky-950 border border-sky-200 dark:border-sky-800 rounded-lg p-4 text-sky-900 dark:text-sky-200 mb-8">
-                        De nieuwste projecten komen weldra online.</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">Gepubliceerd in 2026</p>
                 </div>
+
+                <section aria-labelledby="beeld-titel">
+                    <h2 id="beeld-titel" class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">Schijfindeling
+                        in beeld</h2>
+                    <figure class="overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm">
+                        <button type="button" data-groot="assets/images/linux-lsblk.webp"
+                            data-alt="Terminaluitvoer van lsblk op de Linux-VM met schijf sdb, partities sdb1 tot sdb5 van elk 10 MB en LVM-volume myvg-logvol1."
+                            aria-label="Vergroot de afbeelding: terminaluitvoer van lsblk"
+                            class="block w-full cursor-zoom-in bg-gray-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
+                            <img src="assets/images/linux-lsblk.webp"
+                                alt="Terminaluitvoer van lsblk op de Linux-VM met schijf sdb, partities sdb1 tot sdb5 van elk 10 MB en LVM-volume myvg-logvol1."
+                                width="589" height="363" fetchpriority="high"
+                                class="mx-auto max-h-96 w-full object-contain">
+                        </button>
+                        <figcaption
+                            class="p-3 text-sm text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-900 flex items-center justify-between gap-2">
+                            <span>Controle van de partitietabel en volumes op <code
+                                    class="font-semibold">/dev/sdb</code> via <code
+                                    class="font-semibold">lsblk</code>.</span>
+                            <span class="text-xs font-semibold text-sky-700 dark:text-sky-300">Klik om te
+                                vergroten</span>
+                        </figcaption>
+                    </figure>
+                </section>
+
+                <section class="pt-6 border-t border-gray-100 dark:border-gray-700 flex flex-col gap-4">
+                    <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100">Over dit project</h2>
+
+                    <article
+                        class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300 dark:hover:border-sky-600">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">
+                            Beschrijving</p>
+                        <h3 class="text-base font-bold text-gray-900 dark:text-gray-100">Partities, bestandssystemen en
+                            disk-images</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                            Voor het vak <strong
+                                class="font-semibold text-gray-900 dark:text-gray-100">Besturingssystemen</strong>
+                            werkte ik op een Linux-server rond schijfbeheer en bestandssystemen. De opdracht bestond uit
+                            het aanmaken van partities op een tweede schijf (<code
+                                class="font-semibold text-gray-900 dark:text-gray-100">/dev/sdb</code>), het
+                            formatteren naar <strong
+                                class="font-semibold text-gray-900 dark:text-gray-100">ext4</strong>, het veilig
+                            mounten en unmounten, en het maken en herstellen van ruwe partitie-images met <code
+                                class="font-semibold text-gray-900 dark:text-gray-100">dd</code>.
+                        </p>
+                    </article>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <article
+                            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300 dark:hover:border-sky-600">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">
+                                Aanpak</p>
+                            <h3 class="text-base font-bold text-gray-900 dark:text-gray-100">Partitioneren, imagen &amp;
+                                SSH</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                                Met <code class="font-semibold text-gray-900 dark:text-gray-100">cfdisk</code> maakte ik
+                                twee partities van 10 MB (<code
+                                    class="font-semibold text-gray-900 dark:text-gray-100">sdb4</code> en <code
+                                    class="font-semibold text-gray-900 dark:text-gray-100">sdb5</code>) aan, naast
+                                eerdere LVM-volumes. Na het formatteren en schrijven van een testbestand koppelde ik de
+                                partitie los (<code
+                                    class="font-semibold text-gray-900 dark:text-gray-100">umount</code>), maakte een
+                                byte-voor-byte kopie met <code
+                                    class="font-semibold text-gray-900 dark:text-gray-100">dd</code> en zette die via
+                                SSH met public-keyauthenticatie over.
+                            </p>
+                        </article>
+
+                        <article
+                            class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 flex flex-col gap-2 hover:border-sky-300 dark:hover:border-sky-600">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">
+                                Resultaat</p>
+                            <h3 class="text-base font-bold text-gray-900 dark:text-gray-100">Volledige controle over
+                                block devices</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                                Door het image-bestand op een doelpartitie terug te zetten en opnieuw te mounten, bleef
+                                zowel de bestandssysteemstructuur als de inhoud intact. Zo beheers ik de volledige
+                                keten van <strong class="font-semibold text-gray-900 dark:text-gray-100">block device
+                                    tot mountpoint</strong> en <code
+                                    class="font-semibold text-gray-900 dark:text-gray-100">/etc/fstab</code>.
+                            </p>
+                        </article>
+                    </div>
+                </section>
+
+                <section aria-labelledby="commando-titel"
+                    class="pt-6 border-t border-gray-100 dark:border-gray-700 flex flex-col gap-3">
+                    <h2 id="commando-titel" class="text-xl font-bold text-gray-900 dark:text-gray-100">Gebruikte
+                        terminalcommando&apos;s</h2>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Een overzicht van de belangrijkste
+                        commando&apos;s tijdens deze labo-opdracht:</p>
+                    <pre
+                        class="overflow-x-auto rounded-xl bg-gray-900 p-4 text-xs sm:text-sm text-gray-100 leading-relaxed"><code>lsblk -p
+sudo cfdisk /dev/sdb
+sudo mkfs.ext4 /dev/sdb4
+sudo mkdir -p /mnt/labo
+sudo mount /dev/sdb4 /mnt/labo
+echo "Overdracht via ext4 disk-image" | sudo tee /mnt/labo/brief.txt
+sudo umount /mnt/labo
+sudo dd if=/dev/sdb4 of=~/partitie.img bs=1M
+sudo dd if=~/partitie.img of=/dev/sdb5 bs=1M
+sudo mount /dev/sdb5 /mnt/labo && cat /mnt/labo/brief.txt</code></pre>
+                </section>
+
                 <a href="portfolio.html"
-                    class="mt-auto text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 rounded">←
+                    class="mt-2 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300 rounded">←
                     Terug naar het projectoverzicht</a>
             </main>
 
@@ -160,25 +263,46 @@
                 <section>
                     <h2
                         class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 pb-2 border-b border-gray-300 dark:border-gray-700">
-                        Projectstatus</h2>
+                        Mijn werkwijze</h2>
 
                     <ul class="text-sm text-gray-600 dark:text-gray-300">
                         <li class="flex items-start gap-2 pb-2">
                             <span class="w-2 h-2 mt-2 shrink-0 rounded-full bg-sky-500"></span>
-                            <span>praktijkopdracht graduaat SNB</span>
+                            <span>partities aangemaakt met cfdisk</span>
                         </li>
                         <li class="flex items-start gap-2 pb-2">
                             <span class="w-2 h-2 mt-2 shrink-0 rounded-full bg-sky-500"></span>
-                            <span>labo uitgevoerd &amp; getest</span>
+                            <span>geformatteerd als ext4 &amp; gemount</span>
                         </li>
                         <li class="flex items-start gap-2 pb-2">
                             <span class="w-2 h-2 mt-2 shrink-0 rounded-full bg-sky-500"></span>
-                            <span>verslag &amp; visuals in afwerking</span>
+                            <span>disk-image gemaakt &amp; hersteld met dd</span>
                         </li>
                         <li class="flex items-start gap-2">
                             <span class="w-2 h-2 mt-2 shrink-0 rounded-full bg-sky-500"></span>
-                            <span>uitwerking volgt binnenkort</span>
+                            <span>SSH-sleutel &amp; bestandsoverdracht getest</span>
                         </li>
+                    </ul>
+                </section>
+
+                <section class="pt-4 border-t border-gray-300 dark:border-gray-700">
+                    <h2 class="font-semibold text-gray-900 dark:text-gray-100 text-base mb-3">Gebruikte tools</h2>
+                    <ul class="flex flex-wrap gap-2">
+                        <li
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
+                            Linux CLI</li>
+                        <li
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
+                            cfdisk &amp; lsblk</li>
+                        <li
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
+                            ext4 &amp; LVM</li>
+                        <li
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
+                            dd</li>
+                        <li
+                            class="px-3 py-1 bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 text-xs font-semibold rounded-lg border border-sky-200 dark:border-sky-800">
+                            OpenSSH</li>
                     </ul>
                 </section>
 
@@ -208,6 +332,19 @@
             </ul>
         </footer>
     </div>
+
+    <dialog id="lightbox" aria-labelledby="lightbox-titel"
+        class="m-auto w-11/12 max-w-7xl rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 shadow-xl backdrop:bg-black/75">
+        <h2 id="lightbox-titel" class="sr-only">Vergrote afbeelding</h2>
+        <img id="lightbox-afbeelding" src="assets/images/linux-lsblk.webp" alt=""
+            class="max-h-[85vh] w-full object-contain rounded-lg">
+        <div class="mt-3 flex justify-end">
+            <button type="button" id="lightbox-sluiten"
+                class="cursor-pointer rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 dark:focus-visible:outline-sky-300">
+                Sluiten
+            </button>
+        </div>
+    </dialog>
 </body>
 
 </html>
